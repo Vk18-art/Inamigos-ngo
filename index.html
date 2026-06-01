@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InAmigos Foundation - Uniting Minds For Change</title>
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="InAmigos Foundation is a Section 8 registered non-profit organization working towards education, women empowerment, environment, animal welfare, food distribution, and skill development across India.">
+    <meta name="keywords" content="InAmigos Foundation, Section 8 NGO, Project Prakriti, Project Seva, Project Udaan, NGO Bilaspur, CSR-1 Registered, 80G 12A NGO">
+    <meta name="author" content="InAmigos Foundation">
+    
+    <!-- Google Fonts: Outfit (Headers) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="https://inamigosfoundation.org.in/public/storage/settings/1744214680.jpg" type="image/jpeg">
+</head>
+<body>
+
+    <!-- 1. Sticky Navigation Bar -->
+    <header class="main-header" id="navbar">
+        <div class="header-container">
+            <a href="#" class="logo-link" id="nav-logo">
+                <img src="https://inamigosfoundation.org.in/public/storage/settings/174421468011.jpg" alt="InAmigos Foundation Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-name">InAmigos</span>
+                    <span class="logo-sub">Foundation</span>
+                </div>
+            </a>
+            
+            <!-- Mobile Menu Toggle Button -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#credentials" class="nav-link">Trust</a></li>
+                    <li><a href="#founder" class="nav-link">Founder</a></li>
+                    <li><a href="#benefits" class="nav-link">Why Join</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#impact" class="nav-link">Impact</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#volunteer" class="nav-link">Volunteer</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="https://inamigosfoundation.org.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-nav-cta">Support Us</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. Full-Screen Hero Section -->
+    <section class="hero-section" id="home">
+        <!-- Real NGO event photo background overlayed with glass gradient -->
+        <div class="hero-bg" style="background-image: url('https://inamigosfoundation.org.in/public/storage/settings/169090863311.jpg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-badge">Section 8 Registered Non-Profit</span>
+            <h1 class="hero-title">Uniting Minds<br><span class="highlight-text">For Change</span></h1>
+            <p class="hero-desc">Empowering communities, nurturing nature, and building an inclusive society through education, women empowerment, and sustainable community initiatives across India.</p>
+            <div class="hero-actions">
+                <a href="#volunteer" class="btn btn-primary">Become a Volunteer</a>
+                <a href="#projects" class="btn btn-secondary">Explore Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. NGO Credentials Strip (Immediately below hero, visible without scrolling) -->
+    <div class="credentials-strip" id="credentials">
+        <div class="strip-container">
+            <div class="strip-item">
+                <svg class="strip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Section 8 Registered NGO</span>
+            </div>
+            <div class="strip-item">
+                <svg class="strip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Licensed by Central Govt.</span>
+            </div>
+            <div class="strip-item">
+                <svg class="strip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>80G & 12A Certified</span>
+            </div>
+            <div class="strip-item">
+                <svg class="strip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>CSR-1 Registered</span>
+            </div>
+            <div class="strip-item">
+                <svg class="strip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>NGO Darpan Registered</span>
+            </div>
+            <div class="strip-item">
+                <svg class="strip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>ISO 9001:2015 Certified</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. About InAmigos Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-grid">
+                <div class="about-info-panel">
+                    <span class="section-subtitle">Who We Are</span>
+                    <h2 class="section-title">Nurturing Hope and Building Bright Futures</h2>
+                    <p class="about-text">InAmigos Foundation is a Section 8 registered non-profit organization established on <strong>September 23, 2020</strong>. Grounded in the spirit of active citizenship and collective action, we address critical community problems with agility and care.</p>
+                    <p class="about-text">Through our diverse programs spanning education, environment, women empowerment, and animal welfare, we connect passion with purpose, creating systemic changes that lift individuals and heal ecosystems.</p>
+                    <div class="about-features">
+                        <div class="about-feature-item">
+                            <div class="about-feature-icon teal">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                            </div>
+                            <div>
+                                <h4>Audited & Transparent</h4>
+                                <p>Rigorous financial governance and open operations.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature-item">
+                            <div class="about-feature-icon orange">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                            </div>
+                            <div>
+                                <h4>Community-Driven</h4>
+                                <p>Led by 30,000+ passionate members and volunteers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual-panel">
+                    <div class="about-card-stack">
+                        <!-- Top Floating Card -->
+                        <div class="about-card card-primary">
+                            <div class="card-glow"></div>
+                            <span class="card-year">Since 2020</span>
+                            <h3>Empowering Lives and Ecosystems across India</h3>
+                            <div class="badge-row">
+                                <span class="mini-badge">Section 8 Lic.</span>
+                                <span class="mini-badge">ISO Compliant</span>
+                            </div>
+                        </div>
+                        <!-- Decorative Frame Behind -->
+                        <div class="about-card-decorative-bg"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Mission & Vision Section -->
+    <section class="mission-vision-section" id="mission-vision">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Our Purpose</span>
+                <h2 class="section-title">Driven by Change, Anchored in Service</h2>
+            </div>
+            
+            <div class="cards-grid-two">
+                <!-- Mission Card -->
+                <div class="mv-card card-gradient-teal">
+                    <div class="mv-icon-wrap">
+                        <svg class="mv-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>To foster sustainable socio-economic development and ecological conservation by mobilizing collective efforts, training young professionals, and creating high-impact initiatives in child education, environmental welfare, and gender equality.</p>
+                </div>
+                <!-- Vision Card -->
+                <div class="mv-card card-gradient-orange">
+                    <div class="mv-icon-wrap">
+                        <svg class="mv-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>To build an inclusive, equitable, and green society where youth lead sustainable change, marginalized populations have access to robust education and career growth, and every animal is treated with dignity and compassion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Founder Section -->
+    <section class="founder-section" id="founder">
+        <div class="container">
+            <div class="section-grid align-center">
+                <div class="founder-image-panel">
+                    <div class="founder-card-frame">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=500&h=500&q=80" alt="Govind Shukla - Founder & CEO of InAmigos Foundation" class="founder-img">
+                        <div class="founder-title-badge">
+                            <h3>Govind Shukla</h3>
+                            <p>Founder & CEO</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="founder-info-panel">
+                    <span class="section-subtitle">Meet Our Founder</span>
+                    <h2 class="section-title">Leading the Way Toward Systemic Social Reform</h2>
+                    <p class="founder-text">InAmigos Foundation was born from a simple yet powerful dream of its founder, <strong>Govind Shukla</strong>: to unify diverse minds to execute grassroots actions that generate real change. Under his leadership since September 2020, InAmigos has evolved into an agile social vehicle, touching lives through key campaigns and mentoring tens of thousands of interns.</p>
+                    
+                    <div class="founder-quote-card">
+                        <svg class="quote-mark" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                        <p class="quote-text">Change is not a solo effort. It is the result of thousands of minds uniting under a single goal: to build a better, cleaner, and more compassionate tomorrow for our children.</p>
+                        <span class="quote-author">— Govind Shukla</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Internship & Volunteer Benefits Section ("Why Join InAmigos?") -->
+    <section class="benefits-section" id="benefits">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Get Involved</span>
+                <h2 class="section-title">Why Join InAmigos?</h2>
+                <p class="section-desc mx-auto">We provide a supportive, high-impact environment where your time translates directly into physical growth and social welfare.</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <!-- Benefit 1 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
+                    <h3>Recognized Experience</h3>
+                    <p>Gain credibility with an internship or volunteer experience at an ISO-certified, government-licensed non-profit.</p>
+                </div>
+                <!-- Benefit 2 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                    </div>
+                    <h3>Career & Skill Growth</h3>
+                    <p>Hone your communication, leadership, technical, and management skills through high-responsibility roles.</p>
+                </div>
+                <!-- Benefit 3 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 0 0-7.54 16.59c.2-.2.38-.44.5-.7a3.4 3.4 0 0 1 6.08-1.56L12 17l.96-.67a3.4 3.4 0 0 1 6.08 1.56c.12.26.3.5.5.7A10 10 0 0 0 12 2z"></path></svg>
+                    </div>
+                    <h3>Direct Social Impact</h3>
+                    <p>Witness the direct result of your hard work—from feeding hungry animals to planting trees and training girls.</p>
+                </div>
+                <!-- Benefit 4 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    </div>
+                    <h3>Official Certification</h3>
+                    <p>Receive verifiable certificates of completion, recommendation letters, and achievement awards upon project exit.</p>
+                </div>
+                <!-- Benefit 5 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <h3>Networking & Circles</h3>
+                    <p>Work alongside a diverse cohort of 30,000+ peers, industry experts, and social developers across major cities.</p>
+                </div>
+                <!-- Benefit 6 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <h3>Exposure & Mentorship</h3>
+                    <p>Access direct support resources, leadership trainings, and industry insight webinars scheduled monthly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Projects Section -->
+    <section class="projects-section" id="projects">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Our Initiatives</span>
+                <h2 class="section-title">Active Projects on the Ground</h2>
+                <p class="section-desc mx-auto">We operate 6 core projects, each addressing an essential pillar of environmental conservation and human advancement.</p>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1: Prakriti -->
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80" alt="Project Prakriti tree plantation drive" class="project-img">
+                        <div class="project-tag tag-green">Environment</div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-icon-strip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 22h20L12 2z"></path></svg>
+                            <h3>Project Prakriti</h3>
+                        </div>
+                        <p class="project-desc">A green initiative dedicated to countering climate change, creating native micro-forests, and conducting plantation drives across municipal limits.</p>
+                        <div class="project-stat-bar">
+                            <span class="stat-num text-green">20,000+</span>
+                            <span class="stat-lbl">Trees Planted</span>
+                        </div>
+                        <a href="https://inamigosfoundation.org.in" target="_blank" rel="noopener noreferrer" class="btn btn-card-action">Learn More &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Seva -->
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80" alt="Project Seva food distribution" class="project-img">
+                        <div class="project-tag tag-orange">Nutrition</div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-icon-strip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                            <h3>Project Seva</h3>
+                        </div>
+                        <p class="project-desc">Providing meals, nutritious diets, clean drinking water, and dry rations to daily wage workers, homeless shelters, and underserved families.</p>
+                        <div class="project-stat-bar">
+                            <span class="stat-num text-orange">50,000+</span>
+                            <span class="stat-lbl">Meals Distributed</span>
+                        </div>
+                        <a href="https://inamigosfoundation.org.in" target="_blank" rel="noopener noreferrer" class="btn btn-card-action">Learn More &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Project 3: Udaan -->
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Project Udaan women empowerment" class="project-img">
+                        <div class="project-tag tag-purple">Empowerment</div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-icon-strip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22v-9M9 15l3-3 3 3M12 2a5 5 0 1 0 0 10 5 5 0 1 0 0-10z"></path></svg>
+                            <h3>Project Udaan</h3>
+                        </div>
+                        <p class="project-desc">Empowering women in rural and semi-urban hubs through digital literacy, menstrual hygiene workshops, self-defense classes, and leadership.</p>
+                        <div class="project-stat-bar">
+                            <span class="stat-num text-purple">900+</span>
+                            <span class="stat-lbl">Women & Girls Trained</span>
+                        </div>
+                        <a href="https://inamigosfoundation.org.in" target="_blank" rel="noopener noreferrer" class="btn btn-card-action">Learn More &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Project 4: Jeev -->
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=800&q=80" alt="Project Jeev stray animal rescue" class="project-img">
+                        <div class="project-tag tag-blue">Animal Welfare</div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-icon-strip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                            <h3>Project Jeev</h3>
+                        </div>
+                        <p class="project-desc">A project ensuring stray animal safety, organizing municipal feeding centers, providing basic veterinary care, and conducting rescue runs.</p>
+                        <div class="project-stat-bar">
+                            <span class="stat-num text-blue">Daily</span>
+                            <span class="stat-lbl">Animals Fed & Rescued</span>
+                        </div>
+                        <a href="https://inamigosfoundation.org.in" target="_blank" rel="noopener noreferrer" class="btn btn-card-action">Learn More &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Project 5: Bachpanshala -->
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80" alt="Project Bachpanshala child classroom" class="project-img">
+                        <div class="project-tag tag-yellow">Education</div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-icon-strip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 19.5A2.5 2.5 0 0 0 6.5 22H20M4 19.5V3a1 1 0 0 1 1-1h15v15H6.5a2.5 2.5 0 0 0-2.5 2.5z"></path></svg>
+                            <h3>Project Bachpanshala</h3>
+                        </div>
+                        <p class="project-desc">Setting up informal learning clusters, providing basic books/stationery, and providing fundamental mentorship to slum and rural children.</p>
+                        <div class="project-stat-bar">
+                            <span class="stat-num text-yellow">100%</span>
+                            <span class="stat-lbl">Child Welfare Oriented</span>
+                        </div>
+                        <a href="https://inamigosfoundation.org.in" target="_blank" rel="noopener noreferrer" class="btn btn-card-action">Learn More &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Project 6: Vikas -->
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Project Vikas skill development" class="project-img">
+                        <div class="project-tag tag-teal">Development</div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-icon-strip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                            <h3>Project Vikas</h3>
+                        </div>
+                        <p class="project-desc">Supporting career growth and professional readiness of the youth by organizing large-scale corporate, tech, and social work internship runs.</p>
+                        <div class="project-stat-bar">
+                            <span class="stat-num text-teal">30,000+</span>
+                            <span class="stat-lbl">Interns Onboarded</span>
+                        </div>
+                        <a href="https://inamigosfoundation.org.in" target="_blank" rel="noopener noreferrer" class="btn btn-card-action">Learn More &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Impact Statistics Section -->
+    <section class="impact-stats-section" id="impact">
+        <div class="container">
+            <div class="section-header text-center inverse">
+                <span class="section-subtitle text-orange">Our Journey in Numbers</span>
+                <h2 class="section-title text-white">The Scale of Our Collective Footprint</h2>
+            </div>
+            
+            <div class="stats-counter-grid">
+                <!-- Stat Item 1 -->
+                <div class="stat-item-card">
+                    <h3 class="counter-number" data-target="20000">0</h3>
+                    <span class="counter-plus">+</span>
+                    <p>Trees Planted & Nurtured</p>
+                </div>
+                <!-- Stat Item 2 -->
+                <div class="stat-item-card">
+                    <h3 class="counter-number" data-target="50000">0</h3>
+                    <span class="counter-plus">+</span>
+                    <p>Nutritious Meals Distributed</p>
+                </div>
+                <!-- Stat Item 3 -->
+                <div class="stat-item-card">
+                    <h3 class="counter-number" data-target="900">0</h3>
+                    <span class="counter-plus">+</span>
+                    <p>Women & Girls Empowered</p>
+                </div>
+                <!-- Stat Item 4 -->
+                <div class="stat-item-card">
+                    <h3 class="counter-number" data-target="1500">0</h3>
+                    <span class="counter-plus">+</span>
+                    <p>COVID Relief Beneficiaries</p>
+                </div>
+                <!-- Stat Item 5 -->
+                <div class="stat-item-card">
+                    <h3 class="counter-number" data-target="30000">0</h3>
+                    <span class="counter-plus">+</span>
+                    <p>Interns Mentored & Placed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. COVID Relief Section -->
+    <section class="covid-relief-section" id="covid-relief">
+        <div class="container">
+            <div class="covid-relief-card">
+                <div class="covid-glow-border"></div>
+                <div class="covid-grid">
+                    <div class="covid-info">
+                        <span class="relief-badge">Emergency Response</span>
+                        <h2>Honoring the Resiliency: COVID-19 Relief</h2>
+                        <p>During the critical waves of the global pandemic, InAmigos Foundation rapidly mobilized its volunteers across Chhattisgarh and neighboring zones to provide life-supporting relief items. Our team worked around the clock on the ground when support was needed the most.</p>
+                        
+                        <div class="relief-checklist">
+                            <div class="chk-item">
+                                <svg class="chk-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Essential food support for 1500+ struggling families.</span>
+                            </div>
+                            <div class="chk-item">
+                                <svg class="chk-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Sanitization kits, masks, and sanitizers distributed in rural clusters.</span>
+                            </div>
+                            <div class="chk-item">
+                                <svg class="chk-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Clothing drives for migrant laborers and pavement dwellers.</span>
+                            </div>
+                            <div class="chk-item">
+                                <svg class="chk-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Stationery supply kits distributed to ensure children's study continuity.</span>
+                            </div>
+                            <div class="chk-item">
+                                <svg class="chk-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Daily animal feeding drives in abandoned market complexes.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="covid-visual">
+                        <div class="relief-stat-pill">
+                            <span class="relief-stat-number">1,500+</span>
+                            <span class="relief-stat-desc">Direct Beneficiaries Shielded</span>
+                        </div>
+                        <div class="relief-image-frame">
+                            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=600&q=80" alt="Volunteer distributing clothing and food" class="relief-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Gallery Section (Filterable & Lightbox) -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Visual Stories</span>
+                <h2 class="section-title">Moments of Social Action</h2>
+                <p class="section-desc mx-auto">Explore snapshots of our field teams in action across various projects.</p>
+            </div>
+
+            <!-- Gallery Filter Navigation -->
+            <div class="gallery-filters" id="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="prakriti">Prakriti (Eco)</button>
+                <button class="filter-btn" data-filter="seva">Seva (Food)</button>
+                <button class="filter-btn" data-filter="bachpan">Bachpanshala</button>
+                <button class="filter-btn" data-filter="relief">Covid Relief</button>
+            </div>
+
+            <!-- Gallery Masonry Grid -->
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Gallery Item 1: Prakriti -->
+                <div class="gallery-item" data-category="prakriti">
+                    <div class="gallery-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=600&q=80" alt="Planting saplings during Prakriti drive">
+                        <div class="gallery-overlay-hover">
+                            <span class="gallery-project-title">Project Prakriti</span>
+                            <span class="gallery-action">Click to Expand</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 2: Seva -->
+                <div class="gallery-item" data-category="seva">
+                    <div class="gallery-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=600&q=80" alt="Volunteers serving hot nutritious meals">
+                        <div class="gallery-overlay-hover">
+                            <span class="gallery-project-title">Project Seva</span>
+                            <span class="gallery-action">Click to Expand</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 3: Bachpan -->
+                <div class="gallery-item" data-category="bachpan">
+                    <div class="gallery-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=600&q=80" alt="Informal schooling classes under Bachpanshala">
+                        <div class="gallery-overlay-hover">
+                            <span class="gallery-project-title">Bachpanshala</span>
+                            <span class="gallery-action">Click to Expand</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 4: Relief -->
+                <div class="gallery-item" data-category="relief">
+                    <div class="gallery-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=600&q=80" alt="Food kit distribution during lockdown">
+                        <div class="gallery-overlay-hover">
+                            <span class="gallery-project-title">COVID Relief</span>
+                            <span class="gallery-action">Click to Expand</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 5: Prakriti (Sapling distribution) -->
+                <div class="gallery-item" data-category="prakriti">
+                    <div class="gallery-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=600&q=80" alt="Handing out fruit saplings to farmers">
+                        <div class="gallery-overlay-hover">
+                            <span class="gallery-project-title">Project Prakriti</span>
+                            <span class="gallery-action">Click to Expand</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 6: Seva (Ration kits) -->
+                <div class="gallery-item" data-category="seva">
+                    <div class="gallery-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=600&q=80" alt="Distributing grains and dry items">
+                        <div class="gallery-overlay-hover">
+                            <span class="gallery-project-title">Project Seva</span>
+                            <span class="gallery-action">Click to Expand</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Lightbox Modal -->
+    <div class="lightbox-modal" id="lightbox-modal">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <div class="lightbox-content-wrap">
+            <img class="lightbox-img" id="lightbox-img" src="" alt="Expanded View">
+            <div class="lightbox-caption" id="lightbox-caption">Caption text goes here</div>
+        </div>
+    </div>
+
+    <!-- 12. Improved Volunteer Portal Section -->
+    <section class="volunteer-section" id="volunteer">
+        <div class="container">
+            <div class="volunteer-card">
+                <div class="volunteer-grid">
+                    <div class="vol-content-panel">
+                        <span class="section-subtitle text-orange">Become a Catalyst</span>
+                        <h2>Let's Shape Tomorrow, Together</h2>
+                        <p class="vol-desc">We do not believe in superficial support. We believe in active service. When you join the InAmigos Foundation, you become an active coordinator of change, operating real campaigns and gaining high-value skills along the way.</p>
+                        
+                        <div class="vol-benefits-list">
+                            <div class="v-benefit-item">
+                                <div class="v-benefit-num">1</div>
+                                <div>
+                                    <h4>Direct Hands-On Social Work</h4>
+                                    <p>Plan and run tree planting drives, food packaging campaigns, or teaching modules.</p>
+                                </div>
+                            </div>
+                            <div class="v-benefit-item">
+                                <div class="v-benefit-num">2</div>
+                                <div>
+                                    <h4>Industry & Technical Readiness</h4>
+                                    <p>Master communication, data operations, social marketing, and project management tools.</p>
+                                </div>
+                            </div>
+                            <div class="v-benefit-item">
+                                <div class="v-benefit-num">3</div>
+                                <div>
+                                    <h4>Official Work Certifications</h4>
+                                    <p>Earn verified work credentials, recommendation sheets, and digital badges to upgrade your LinkedIn profile.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="vol-action-panel">
+                        <div class="vol-form-header">
+                            <h3>Start Your Journey</h3>
+                            <p>Choose your pathway to get onboarded directly through our official channels.</p>
+                        </div>
+                        
+                        <div class="vol-buttons-stack">
+                            <a href="https://inamigosfoundation.org.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary vol-btn">
+                                <span>Become a Volunteer</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </a>
+                            <a href="https://inamigosfoundation.org.in" target="_blank" rel="noopener noreferrer" class="btn btn-secondary vol-btn">
+                                <span>Apply for Internships</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </a>
+                            <a href="https://inamigosfoundation.org.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline vol-btn">
+                                <span>Support Our Mission</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </a>
+                        </div>
+                        
+                        <div class="vol-trust-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                            <span>Official Non-Profit Portal • Audited Operations</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. Social Media Connect Section -->
+    <section class="social-section" id="social">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Stay Connected</span>
+                <h2 class="section-title">Join Our Social Communities</h2>
+                <p class="section-desc mx-auto">Follow our verified social accounts to receive daily field reports, volunteer stories, and upcoming drive notices.</p>
+            </div>
+            
+            <div class="social-cards-grid">
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/company/inamigos-foundation" target="_blank" rel="noopener noreferrer" class="social-card linkedin">
+                    <div class="social-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </div>
+                    <h4>LinkedIn</h4>
+                    <p class="social-desc">Professional updates & corporate relations</p>
+                    <span class="social-action-txt">Follow Page &rarr;</span>
+                </a>
+                <!-- Instagram -->
+                <a href="https://instagram.com/inamigos" target="_blank" rel="noopener noreferrer" class="social-card instagram">
+                    <div class="social-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </div>
+                    <h4>Instagram</h4>
+                    <p class="social-desc">Daily campaign captures & visual stories</p>
+                    <span class="social-action-txt">Follow Feed &rarr;</span>
+                </a>
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/share/1CeyCkB3uL/" target="_blank" rel="noopener noreferrer" class="social-card facebook">
+                    <div class="social-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </div>
+                    <h4>Facebook</h4>
+                    <p class="social-desc">Community highlights & drive schedules</p>
+                    <span class="social-action-txt">Connect Now &rarr;</span>
+                </a>
+                <!-- Twitter/X -->
+                <a href="https://twitter.com/InAmigosF" target="_blank" rel="noopener noreferrer" class="social-card twitter">
+                    <div class="social-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                    </div>
+                    <h4>Twitter / X</h4>
+                    <p class="social-desc">Real-time announcements & public threads</p>
+                    <span class="social-action-txt">Follow Posts &rarr;</span>
+                </a>
+                <!-- YouTube -->
+                <a href="https://youtube.com/@inamigosfoundation" target="_blank" rel="noopener noreferrer" class="social-card youtube">
+                    <div class="social-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                    </div>
+                    <h4>YouTube</h4>
+                    <p class="social-desc">Documentaries & volunteer testimonial videos</p>
+                    <span class="social-action-txt">Subscribe &rarr;</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. Contact/Footer Section -->
+    <footer class="footer-area">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1: About NGO -->
+                    <div class="footer-col about-col">
+                        <div class="footer-logo">
+                            <img src="https://inamigosfoundation.org.in/public/storage/settings/174421468011.jpg" alt="InAmigos Logo" class="footer-logo-img">
+                            <div>
+                                <span class="logo-name">InAmigos</span>
+                                <span class="logo-sub">Foundation</span>
+                            </div>
+                        </div>
+                        <p class="footer-tagline">"Uniting Minds For Change"</p>
+                        <p class="footer-about-text">A Section 8 non-profit organization dedicated to fostering long-term social impact, environmental harmony, and educational equity across India.</p>
+                    </div>
+                    
+                    <!-- Column 2: Navigation Links -->
+                    <div class="footer-col links-col">
+                        <h3>Quick Navigation</h3>
+                        <ul class="footer-links">
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#credentials">Trust & Credentials</a></li>
+                            <li><a href="#founder">Meet Our Founder</a></li>
+                            <li><a href="#projects">Active Projects</a></li>
+                            <li><a href="#impact">Social Impact Numbers</a></li>
+                            <li><a href="#gallery">Campaign Gallery</a></li>
+                            <li><a href="#volunteer">Volunteer Portal</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Contact & Legal -->
+                    <div class="footer-col contact-col">
+                        <h3>Contact Info</h3>
+                        <ul class="footer-contact-info">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                <a href="mailto:support@inamigosfoundation.org.in">support@inamigosfoundation.org.in</a>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                <span>Bilaspur, Chhattisgarh, India</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="footer-certifications">
+                            <h4>Official Registration info</h4>
+                            <p>CIN: U85300CT2020NPL010729<br>NITI Aayog Darpan ID: CT/2021/0281691</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Copyright Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="bottom-flex">
+                    <p class="copyright-txt">&copy; 2026 InAmigos Foundation. All Rights Reserved. "Uniting Minds For Change" is a registered trademark of InAmigos Foundation.</p>
+                    <div class="bottom-links">
+                        <a href="https://inamigosfoundation.org.in" target="_blank" rel="noopener noreferrer">Official Website</a>
+                        <span class="divider">|</span>
+                        <a href="#credentials">Licenses & compliance</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script Link -->
+    <script src="script.js"></script>
+</body>
+</html>
